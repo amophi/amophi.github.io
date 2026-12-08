@@ -1,11 +1,10 @@
 ---
 title: STELLA
-display: STELLA
-short: STELLA
 order: 2
 year: 2026
 category: 현장실습
-tile: { big: "27.6", to: "4.4", unit: "초", line: "품질점수 첫 조회 · 약 1,300만 행", tone: navy, r: 1.3, len: 3.08 }
+tag: "신규 기능 개발"
+tech: "Java, Spring, JPA, MariaDB"
 description: AI 데이터·모델 품질 관리 플랫폼에 측정 결과 대시보드, 데이터 탐색, 이상 감지, 음성 라벨링 검증을 새로 만든 작업
 summary: 슈어소프트테크의 AI 데이터·모델 품질 관리 플랫폼 STELLA에서 신규 기능 6종을 설계부터 검증까지 맡았습니다. 측정 에이전트의 결과를 보여 주는 대시보드, 표를 바로 그래프로 바꾸는 데이터 브라우저, 수집 데이터의 이상 감지와 정기 품질 진단, 음성 라벨링 검증 흐름을 만들고, 큰 데이터에서도 버티는지 직접 재서 확인했습니다.
 role: 신규 기능 설계·개발·검증

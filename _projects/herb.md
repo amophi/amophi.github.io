@@ -1,11 +1,10 @@
 ---
 title: HERB
-display: HERB
-short: HERB
 order: 1
 year: 2026
 category: 현장실습
-tile: { big: "3.9", to: "0.2", unit: "초", line: "동시 접속 50명 평균 응답", tone: pink, r: 1.3, len: 2.88 }
+tag: "성능 시험 · 기능 개발"
+tech: "Java, Spring Boot, MariaDB, JMeter"
 description: 연구개발 과제 통합 관리 시스템(PMS)의 성능을 재고 고치고, 새 기능을 만든 현장실습 작업
 summary: 슈어소프트테크 AX품질팀 현장실습에서 사내 과제 관리 시스템 HERB를 맡았습니다. 부하 시험을 직접 설계해 병목 화면을 찾고, 쿼리와 집계 방식을 바꿔 동시 접속 50명 기준 평균 응답을 3.9초에서 0.2초로 줄였습니다. 이어서 문서 번호 자동 부여, 화면별 이용 안내, 사내 설치형 AI 모델 연동 검토를 맡았습니다.
 role: 성능 시험·최적화, 신규 기능 개발, 결함 수정

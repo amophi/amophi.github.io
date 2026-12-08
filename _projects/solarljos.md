@@ -1,11 +1,10 @@
 ---
 title: Solarljos
-display: Solarljos
-short: Solarljos
 order: 8
 year: 2026
 category: 도구
-tile: { big: "200", to: "1,316", unit: "개", line: "바이트까지 같은 git 사본", tone: pink, r: 0.98, len: 3.63 }
+tag: "1인 개발"
+tech: "Node.js, C#"
 description: 사본이 남아 있을 만한 15곳을 뒤져 지운 파일을 되살리는 Windows 복구 도구
 summary: SSD의 TRIM 때문에 예전 방식의 삭제 취소로는 지운 파일을 거의 되살릴 수 없습니다. 그래서 휴지통 · 편집기 로컬 히스토리 · git · 볼륨 섀도 복사본 · AI 코딩 에이전트 기록처럼 파일의 사본이 남아 있을 만한 15곳을 한 번에 검색하고, 사본마다 경로 · 시각 · 신뢰도를 보여 준 뒤 고른 사본을 새 폴더에 되살립니다. 설치 없이 실행하는 WPF(.NET 10) 프로그램과 Node.js 엔진으로 만들어 GitHub 릴리스로 배포하고 있습니다.
 role: 1인 개발 (기획 · 설계 · 개발 · 시험 · CI)

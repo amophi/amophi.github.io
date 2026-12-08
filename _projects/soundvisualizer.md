@@ -1,11 +1,10 @@
 ---
 title: SoundVisualizer
-display: SoundVisualizer
-short: SoundVisualizer
 order: 4
 year: 2026
 category: 앱
-tile: { img: t-sv, w: 1100, h: 688, r: 1.6, alt: "SoundVisualizer Android 제품 화면, 테두리가 노랗게 빛나는 휴대폰" }
+tag: "SOVIS · 팀장"
+tech: "Kotlin, C++, C#, ONNX Runtime"
 description: 소리의 방향 · 크기 · 종류를 화면 가장자리에 그려 주는 접근성 앱 (Android · Windows)
 summary: 청각장애인과 난청 사용자를 위해, 재생되는 소리가 어느 쪽에서 얼마나 크게 어떤 종류로 나는지를 화면 위 오버레이로 보여 줍니다. Windows판은 영상 · 음악 · 게임 · 화상회의 어떤 화면 위에서도 클릭을 막지 않고 동작하고, Android판은 다른 앱 위에 소리의 방향과 크기를 겹쳐 그리면서 온디바이스 AI가 분류한 소리 종류를 색과 진동으로 알립니다. 팀 SOVIS의 팀장으로 기획부터 개발 · 배포까지 이끌었고, 농학교 청각장애 학생들의 실증을 거쳐 2026년에 공모전 세 곳에서 상을 받았습니다.
 role: 팀장 · 기획 · 앱 개발 · AI 연동 · CI/CD
@@ -47,7 +46,7 @@ gallery:
   - { src: sv-demo-1, alt: "체험 데모, 오른쪽에서 난 곰 울음소리가 화면 오른쪽 가장자리에 빨갛게 그려진 장면", w: 1368, h: 770 }
   - { src: sv-demo-2, alt: "체험 데모, 사람 말소리가 양쪽 가장자리에 노랗게 그려지고 자막이 나오는 장면", w: 1368, h: 770 }
   - { src: sv-windows-page, alt: "팀 SOVIS 사이트의 SoundVisualizer Windows 화면", w: 1800, h: 1038, span: true }
-gallery_caption: "위 두 장은 팀 사이트의 체험 데모입니다. 앱과 같은 그리기 방식으로 소리의 방향 · 크기 · 종류를 화면 가장자리에 그립니다."
+gallery_caption: "윗줄 두 장은 팀 사이트의 체험 데모로, 앱과 같은 그리기 방식으로 소리의 방향 · 크기 · 종류를 화면 가장자리에 그립니다. 아래는 팀 사이트의 Windows판 제품 화면입니다."
 figures:
   - { src: sv-android, w: 2000, h: 574, alt: "SoundVisualizer Android 화면 다섯 가지: 환경음, 사람 소리, 위협음, 왼쪽, 오른쪽" }
   - { src: sv-windows, w: 2400, h: 342, alt: "SoundVisualizer Windows 오버레이 다섯 가지" }

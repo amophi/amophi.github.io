@@ -1,11 +1,10 @@
 ---
 title: CampusScanner
-display: CampusScanner
-short: CampusScanner
 order: 6
 year: 2026
 category: 웹
-tile: { img: t-campusscanner, w: 1000, h: 562, r: 1.78, alt: "CampusScanner 첫 화면, 파리의 단기 프로그램 소개" }
+tag: "MEVI · 공동 개발"
+tech: "Next.js, Supabase, Python"
 description: 해외 대학의 단기 프로그램을 한곳에서 찾고 비교하는 서비스
 summary: 교환학생은 부담스럽고 여행만 가기는 아쉬운 대학생을 위해, 해외 대학의 Summer · Winter School 같은 1~6주 단기 프로그램의 일정 · 비용 · 지원 마감을 학교 공식 출처와 함께 보여 주는 서비스입니다. MEVI 팀에서 공동으로 개발하고 있고, 저장소에서 가장 많은 커밋을 맡았습니다. 2026년 11월에 공개 베타를 열었습니다.
 role: 공동 개발

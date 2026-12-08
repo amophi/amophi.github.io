@@ -4,14 +4,10 @@ title: 찾는 페이지가 없습니다
 permalink: /404.html
 sitemap: false
 ---
-{% include topbar.html %}
-<main id="main">
-  <div class="p-head">
-    <h1 class="p-head__title" data-fit data-fit-max="0.34">404</h1>
-    <div class="p-head__row">
-      <p class="p-head__tag">찾는 페이지가 없습니다. 주소가 바뀌었을 수 있습니다.</p>
-      <p class="p-head__acts"><a class="button" href="{{ '/' | relative_url }}">첫 화면으로</a><a class="button button--deep" href="{{ '/#work' | relative_url }}">작업 보기</a></p>
-    </div>
-  </div>
-</main>
-{% include footer.html %}
+<p class="nav"><a href="{{ '/' | relative_url }}">홈</a> | <a href="{{ '/#projects' | relative_url }}">Projects</a></p>
+<h1>404</h1>
+<p>찾는 페이지가 없습니다. 주소가 바뀌었을 수 있습니다.</p>
+<ul>
+  <li><a href="{{ '/' | relative_url }}">홈으로 가기</a></li>
+  <li><a href="{{ '/#projects' | relative_url }}">프로젝트 목록 보기</a></li>
+</ul>

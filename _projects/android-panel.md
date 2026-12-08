@@ -1,11 +1,10 @@
 ---
 title: Android Panel
-display: Android Panel
-short: Android Panel
 order: 7
 year: 2026
 category: 도구
-tile: { big: "70", to: "2", unit: "ms", line: "터치 입력 지연", tone: navy, r: 0.98, len: 2.37 }
+tag: "1인 개발"
+tech: "JavaScript, scrcpy, WebCodecs"
 description: USB로 연결한 안드로이드 화면을 VS Code 사이드바에서 보고 조작하는 확장
 summary: 연결한 안드로이드 기기의 화면을 VS Code 사이드바 패널에 띄우고 마우스와 키보드로 조작합니다. scrcpy 실행 파일 대신 기기의 scrcpy 서버와 직접 통신하는 클라이언트를 npm 의존성 없이 순수 JavaScript로 만들어, 앱 하나를 가상 디스플레이에 따로 띄우고 폰 본체 화면은 비워 둘 수 있습니다. VS Code Marketplace와 Open VSX에 v0.3.1을 배포했습니다.
 role: 1인 개발 (기획 · 설계 · 구현 · 실기기 검증 · 배포 자동화)

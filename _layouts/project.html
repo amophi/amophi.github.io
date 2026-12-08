@@ -2,136 +2,121 @@
 layout: default
 ---
 {% assign p = page %}
-{% assign imgbase = '/assets/img/' | relative_url %}
+{% assign img = '/assets/img/' | relative_url %}
 {% assign rows = "" | split: "" %}
 {% for g in site.data.figures %}{% for r in g.rows %}{% if r.slug == p.slug %}{% assign rows = rows | push: r %}{% endif %}{% endfor %}{% endfor %}
-{% include topbar.html %}
-<main id="main">
-  <header class="p-head">
-    <h1 class="p-head__title{% if p.ko_title %} is-ko{% endif %}"{% unless p.ko_title %} data-fit data-fit-max="0.34"{% endunless %}>{{ p.display | default: p.title }}</h1>
-    <div class="p-head__row" data-in>
-      <p class="p-head__tag">{{ p.description }}</p>
-      <dl class="p-facts">
-        {% if p.role %}<div><dt>역할</dt><dd>{{ p.role }}</dd></div>{% endif %}
-        {% if p.period %}<div><dt>기간</dt><dd class="num">{{ p.period }}</dd></div>{% endif %}
-        {% if p.team %}<div><dt>인원</dt><dd>{{ p.team }}</dd></div>{% endif %}
-        {% if p.status %}<div><dt>상태</dt><dd>{{ p.status }}</dd></div>{% endif %}
-      </dl>
-    </div>
-  </header>
+<p class="nav"><a href="{{ '/' | relative_url }}">홈</a> | <a href="{{ '/#projects' | relative_url }}">Projects</a></p>
 
-  {% comment %} A work known by a figure shows that figure across the page, the way its tile does on the wall. {% endcomment %}
-  {% assign poster = false %}{% if p.tile.big or p.tile.lines %}{% assign poster = true %}{% endif %}
-  {% if poster %}
-  <section class="p-poster p-poster--{{ p.tile.tone | default: 'pink' }}" aria-label="대표 수치">
-    {% if p.tile.lines %}<p class="p-poster__num" style="--len: {{ p.tile.len_row | default: 5 }}">{% for l in p.tile.lines %}<span>{{ l }}</span>{% endfor %}</p>
-    {% else %}<p class="p-poster__num" style="--len: {{ p.tile.len | default: 3 }}"><span>{{ p.tile.big }}</span>{% if p.tile.to %}{% include arrow.html %}<span>{{ p.tile.to }}</span>{% endif %}{% if p.tile.unit %}<i>{{ p.tile.unit }}</i>{% endif %}</p>{% endif %}
-    <p class="p-poster__line">{{ p.tile.line }}</p>
-  </section>
-  {% endif %}
+<h1>{{ p.title }}</h1>
+<p class="lead">{{ p.description }}</p>
+<ul>
+  {% if p.role %}<li><b>역할</b>: {{ p.role }}</li>{% endif %}
+  {% if p.team %}<li><b>인원</b>: {{ p.team }}</li>{% endif %}
+  {% if p.period %}<li><b>기간</b>: {{ p.period }}</li>{% endif %}
+  {% if p.status %}<li><b>상태</b>: {{ p.status }}</li>{% endif %}
+</ul>
 
-  {% if p.metrics %}
-  <div class="p-metrics" style="--n: {{ p.metrics | size }}" data-in>
-    {% for m in p.metrics %}<div><b class="num">{{ m.value }}</b><span>{{ m.label }}</span></div>{% endfor %}
-  </div>
-  {% endif %}
+{% if p.cover %}
+<figure class="shot{% if p.cover_fit == 'contain' %} shot--plain{% endif %}">
+  <img src="{{ img }}{{ p.cover }}.webp" alt="{{ p.cover_alt }}" width="{{ p.cover_w | default: 1600 }}" height="{{ p.cover_h | default: 1000 }}">
+  {% if p.cover_caption %}<figcaption>{{ p.cover_caption }}</figcaption>{% endif %}
+</figure>
+{% elsif p.strip %}
+<figure class="shot row" style="--n: {{ p.strip | size }}">
+  {% for s in p.strip %}<img src="{{ img }}{{ s.src }}.webp" alt="{{ s.alt }}" width="{{ s.w }}" height="{{ s.h }}">{% endfor %}
+</figure>
+{% endif %}
 
-  {% if p.cover %}
-  <figure class="p-media{% if p.cover_fit == 'contain' %} p-media--contain{% endif %}">
-    <img src="{{ imgbase }}{{ p.cover }}.webp" alt="{{ p.cover_alt }}" width="{{ p.cover_w | default: 1600 }}" height="{{ p.cover_h | default: 1000 }}">
-    {% if p.cover_caption %}<figcaption>{{ p.cover_caption }}</figcaption>{% endif %}
-  </figure>
-  {% elsif p.strip %}
-  <div class="p-strip" style="--n: {{ p.strip | size }}">
-    {% for s in p.strip %}<img src="{{ imgbase }}{{ s.src }}.webp" alt="{{ s.alt }}" width="{{ s.w }}" height="{{ s.h }}">{% endfor %}
-  </div>
-  {% endif %}
+<h2 id="overview">📝 Overview</h2>
+<p>{{ p.summary }}</p>
 
-  {% comment %} The first measured row is already the figure above when the work has one; the list carries the rest. {% endcomment %}
-  {% assign skip = 0 %}{% if poster and p.tile.to %}{% assign skip = 1 %}{% endif %}
-  {% if rows.size > skip %}
-  <section class="p-figs" aria-labelledby="figs-title">
-    <h2 id="figs-title">{% if skip == 1 %}함께 잰 값{% else %}측정 전후{% endif %}</h2>
-    <ul>
-      {% for r in rows offset: skip %}
-      {% capture bl %}{% if r.before_label %}{{ r.before_label }}{% else %}{{ r.before }}{{ r.unit }}{% endif %}{% endcapture %}
-      {% capture al %}{% if r.after_label %}{{ r.after_label }}{% else %}{{ r.after }}{{ r.unit }}{% endif %}{% endcapture %}
-      <li><span>{{ r.metric }}</span><b class="num">{{ bl }}{% include arrow.html %}{{ al }}</b></li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endif %}
+{% if p.metrics or rows.size > 0 %}
+<h2 id="numbers">📊 Numbers</h2>
+{% if p.metrics %}
+<table>
+<thead><tr><th>수치</th><th>내용</th></tr></thead>
+<tbody>
+{% for m in p.metrics %}<tr><td><b>{{ m.value }}</b></td><td>{{ m.label }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+{% if rows.size > 0 %}
+<h3>측정 전후</h3>
+<table>
+<thead><tr><th>항목</th><th>전 → 후</th></tr></thead>
+<tbody>
+{% for r in rows %}
+{% capture bl %}{% if r.before_label %}{{ r.before_label }}{% else %}{{ r.before }}{{ r.unit }}{% endif %}{% endcapture %}
+{% capture al %}{% if r.after_label %}{{ r.after_label }}{% else %}{{ r.after }}{{ r.unit }}{% endif %}{% endcapture %}
+<tr><td>{{ r.metric }}</td><td>{{ bl }} → <b>{{ al }}</b></td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+{% endif %}
 
-  {% if p.specimen %}
-  <section class="p-spec" aria-labelledby="spec-title">
-    <h2 id="spec-title">명령 해석 예</h2>
-    <div>
-      <blockquote lang="en">{{ p.specimen.sentence }}</blockquote>
-      <dl>{% for x in p.specimen.parts %}<div><dt>{{ x.k }}</dt><dd lang="en">{{ x.v }}</dd></div>{% endfor %}</dl>
-      <p class="p-note">{{ p.specimen.note }}</p>
-    </div>
-  </section>
-  {% endif %}
+{% if p.specimen %}
+<h2 id="example">💬 Command Example</h2>
+<blockquote lang="en"><p>{{ p.specimen.sentence }}</p></blockquote>
+<table>
+<thead><tr><th>항목</th><th>해석</th></tr></thead>
+<tbody>
+{% for x in p.specimen.parts %}<tr><td>{{ x.k }}</td><td><code>{{ x.v }}</code></td></tr>
+{% endfor %}
+</tbody>
+</table>
+<p>{{ p.specimen.note }}</p>
+{% endif %}
 
-  <div class="p-body">
-    <h2>개요</h2>
-    <div data-in><p class="p-summary">{{ p.summary }}</p></div>
+{% if p.highlights %}
+<h2 id="built">🛠 What I Built</h2>
+<ul>
+{% for h in p.highlights %}  <li>{{ h }}</li>
+{% endfor %}</ul>
+{% endif %}
 
-    {% if p.highlights %}
-    <h2>주요 구현</h2>
-    <ul class="p-list" data-in>
-      {% for h in p.highlights %}<li>{{ h }}</li>{% endfor %}
-    </ul>
-    {% endif %}
+{% if p.challenges %}
+<h2 id="problems">🧩 Problems &amp; Fixes</h2>
+<ol>
+{% for c in p.challenges %}  <li><b>문제</b>: {{ c.problem }}<br><b>해결</b>: {{ c.solution }}</li>
+{% endfor %}</ol>
+{% endif %}
 
-    {% if p.challenges %}
-    <h2>문제와 해결</h2>
-    <div class="p-pairs" data-in>
-      {% for c in p.challenges %}
-      <div><p><b>문제</b>{{ c.problem }}</p><p><b>해결</b>{{ c.solution }}</p></div>
-      {% endfor %}
-    </div>
-    {% endif %}
+{% if p.stack %}
+<h2 id="tech">⚙️ Tech Stack</h2>
+<p>{% for s in p.stack %}<code>{{ s }}</code> {% endfor %}</p>
+{% endif %}
 
-    {% if p.stack %}
-    <h2>기술</h2>
-    <ul class="p-stack" data-in>{% for s in p.stack %}<li>{{ s }}</li>{% endfor %}</ul>
-    {% endif %}
+{% if p.gallery or p.figures or p.cover and p.strip %}
+<h2 id="screens">🖼 Screens</h2>
+{% if p.gallery %}
+<figure class="shot">
+  <div class="pair">{% for g in p.gallery %}<img{% if g.span %} class="is-wide"{% endif %} src="{{ img }}{{ g.src }}.webp" alt="{{ g.alt }}" loading="lazy" width="{{ g.w | default: 1200 }}" height="{{ g.h | default: 800 }}">{% endfor %}</div>
+  {% if p.gallery_caption %}<figcaption>{{ p.gallery_caption }}</figcaption>{% endif %}
+</figure>
+{% endif %}
+{% if p.cover and p.strip %}
+<figure class="shot row" style="--n: {{ p.strip | size }}">
+  {% for s in p.strip %}<img src="{{ img }}{{ s.src }}.webp" alt="{{ s.alt }}" loading="lazy" width="{{ s.w }}" height="{{ s.h }}">{% endfor %}
+</figure>
+{% endif %}
+{% for f in p.figures %}
+<figure class="shot shot--plain"><img src="{{ img }}{{ f.src }}.webp" alt="{{ f.alt }}" width="{{ f.w }}" height="{{ f.h }}" loading="lazy"></figure>
+{% endfor %}
+{% endif %}
 
-    {% if p.links %}
-    <h2>링크</h2>
-    <ul class="p-links" data-in>
-      {% for l in p.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}
-    </ul>
-    {% endif %}
-  </div>
+{% if p.links %}
+<h2 id="links">🔗 Links</h2>
+<ul>
+{% for l in p.links %}  <li><a href="{{ l.url }}">{{ l.label }}</a></li>
+{% endfor %}</ul>
+{% endif %}
 
-  {% if p.gallery %}
-  <figure class="p-grid">
-    {% for g in p.gallery %}<img{% if g.span %} class="is-wide"{% endif %} src="{{ imgbase }}{{ g.src }}.webp" alt="{{ g.alt }}" loading="lazy" width="{{ g.w | default: 1200 }}" height="{{ g.h | default: 800 }}">{% endfor %}
-    {% if p.gallery_caption %}<figcaption>{{ p.gallery_caption }}</figcaption>{% endif %}
-  </figure>
-  {% endif %}
-
-  {% if p.cover and p.strip %}
-  <div class="p-strip" style="--n: {{ p.strip | size }}">
-    {% for s in p.strip %}<img src="{{ imgbase }}{{ s.src }}.webp" alt="{{ s.alt }}" loading="lazy" width="{{ s.w }}" height="{{ s.h }}">{% endfor %}
-  </div>
-  {% endif %}
-
-  {% for f in p.figures %}
-  <figure class="p-media p-media--contain p-media--light">
-    <img src="{{ imgbase }}{{ f.src }}.webp" alt="{{ f.alt }}" width="{{ f.w }}" height="{{ f.h }}" loading="lazy">
-  </figure>
-  {% endfor %}
-
-  {% assign all = site.projects | sort: "order" %}
-  {% for x in all %}{% if x.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
-  {% assign nidx = idx | plus: 1 %}{% if nidx >= all.size %}{% assign nidx = 0 %}{% endif %}
-  {% assign nxt = all[nidx] %}
-  <a class="p-next" href="{{ nxt.url | relative_url }}">
-    <small>다음 작업</small>
-    <b class="{% if nxt.ko_title %}is-ko{% endif %}">{{ nxt.display | default: nxt.title }}</b>
-  </a>
-</main>
-{% include footer.html %}
+{% assign all = site.projects | sort: "order" %}
+{% for x in all %}{% if x.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+{% assign last = all.size | minus: 1 %}
+{% if idx == 0 %}{% assign pidx = last %}{% else %}{% assign pidx = idx | minus: 1 %}{% endif %}
+{% if idx == last %}{% assign nidx = 0 %}{% else %}{% assign nidx = idx | plus: 1 %}{% endif %}
+<hr>
+<p class="pager"><a href="{{ all[pidx].url | relative_url }}">← {{ all[pidx].title }}</a><a href="{{ all[nidx].url | relative_url }}">{{ all[nidx].title }} →</a></p>

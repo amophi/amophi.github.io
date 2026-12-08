@@ -1,0 +1,8 @@
+{% comment %} Projects 표의 줄. include.cats 는 "|웹|" 처럼 | 로 감싼 종류 목록 {% endcomment %}
+{% assign all = site.projects | sort: "order" %}
+{% for p in all %}{% assign c = p.category | prepend: "|" | append: "|" %}{% if include.cats contains c %}
+<tr>
+<td><a href="{{ p.url | relative_url }}"><b>{{ p.title }}</b></a><br><sub>{{ p.tag }}</sub></td>
+<td>{{ p.description }}. {{ p.status }}<br><sub>{{ p.tech }}</sub></td>
+</tr>
+{% endif %}{% endfor %}
