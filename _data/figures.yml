@@ -12,7 +12,6 @@
     - { work: STELLA, slug: stella, metric: "어두운 화면 글자 대비", before: "1.78", after: "5.3", unit: ":1", year: 2026 }
 - group: 개인 · 팀 프로젝트
   rows:
-    - { work: Android Panel, slug: android-panel, metric: "입력 지연 (터치 주입까지 중앙값)", before: "70", after: "2", unit: "ms", year: 2026 }
     - { work: SoundVisualizer, slug: soundvisualizer, metric: "Android APK 크기 (arm64)", before: "56.7", after: "34.2", unit: "MB", year: 2026 }
     - { work: SoundVisualizer, slug: soundvisualizer, metric: "외곽선 모드 CPU (한 코어 기준)", before: "89", after: "46", unit: "%", year: 2026 }
     - { work: Solarljos, slug: solarljos, metric: "바이트까지 같은 git 사본", before: "200", after: "1316", after_label: "1,316개", unit: "개", year: 2026 }

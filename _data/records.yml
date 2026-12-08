@@ -9,4 +9,4 @@ certs:
   - { name: "ADsP (데이터 분석 준전문가)", date: "2026.08" }
   - { name: "AWS Certified AI Practitioner", date: "2026.08" }
   - { name: "TOEFL ITP 610", date: "2026.07" }
-  - { name: "TOEIC 930", date: "" }
+  - { name: "TOEIC 930", date: "2022.03" }
