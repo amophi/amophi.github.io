@@ -1,0 +1,40 @@
+title: 김도환
+tagline: 개발자 포트폴리오
+description: 측정하고, 고치고, 시험으로 확인하는 개발자 김도환의 작업 모음
+url: "https://amophi.github.io"
+baseurl: ""
+lang: ko
+author: 김도환
+github_username: amophi
+email: nawwhod@gmail.com
+
+collections:
+  projects:
+    output: true
+    permalink: /work/:name/
+
+locale: ko_KR
+
+defaults:
+  - scope: { path: "" }
+    values: { image: /assets/img/og.jpg }
+  - scope: { type: projects }
+    values: { layout: project }
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - .taste-skill
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - docker-compose.yml
+  - tools
+  - vendor

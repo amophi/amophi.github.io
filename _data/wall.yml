@@ -1,0 +1,5 @@
+# Rows of the work wall: each row has its own height (px on desktop); tiles share the width by their ratio (tile.r).
+- { h: 360, items: [swapstay, pildong, gcs] }
+- { h: 240, items: [herb, stella, dataqualityagent, campusscanner] }
+- { h: 300, items: [soundvisualizer, android-panel, solarljos, marc-2026] }
+- { h: 378, items: [dead0, highscore] }

@@ -1,0 +1,20 @@
+# 측정 전후. before/after are plain numbers; unit is appended to both.
+# before_label/after_label override the printed text when the number needs separators.
+# pick: a row with this label can be chosen in "기다려 보기" (only for times; the first one is shown first).
+- group: 슈어소프트테크 현장실습
+  rows:
+    - { work: HERB, slug: herb, metric: "동시 접속 50명 평균 응답", before: "3.9", after: "0.2", unit: "초", year: 2026, pick: "HERB 평균 응답" }
+    - { work: HERB, slug: herb, metric: "같은 조건의 오류율", before: "18.2", after: "0", unit: "%", year: 2026 }
+    - { work: HERB, slug: herb, metric: "관리자 대시보드 응답", before: "13.9", after: "0.18", unit: "초", year: 2026, pick: "HERB 관리자 대시보드" }
+    - { work: HERB, slug: herb, metric: "주요 19개 화면의 SQL 수", before: "817", after: "268", unit: "건", year: 2026 }
+    - { work: HERB, slug: herb, metric: "문서 990개 번호 일괄 부여", before: "39.5", after: "0.4", unit: "초", year: 2026 }
+    - { work: STELLA, slug: stella, metric: "품질점수 첫 조회 (약 1,300만 행)", before: "27.6", after: "4.4", unit: "초", year: 2026, pick: "STELLA 품질점수 조회" }
+    - { work: STELLA, slug: stella, metric: "통계 첫 결과 (300만 행)", before: "4.7", after: "0.8", unit: "초", year: 2026, pick: "STELLA 통계" }
+    - { work: STELLA, slug: stella, metric: "어두운 화면 글자 대비", before: "1.78", after: "5.3", unit: ":1", year: 2026 }
+- group: 개인 · 팀 프로젝트
+  rows:
+    - { work: Android Panel, slug: android-panel, metric: "입력 지연 (터치 주입까지 중앙값)", before: "70", after: "2", unit: "ms", year: 2026 }
+    - { work: SoundVisualizer, slug: soundvisualizer, metric: "Android APK 크기 (arm64)", before: "56.7", after: "34.2", unit: "MB", year: 2026 }
+    - { work: SoundVisualizer, slug: soundvisualizer, metric: "외곽선 모드 CPU (한 코어 기준)", before: "89", after: "46", unit: "%", year: 2026 }
+    - { work: Solarljos, slug: solarljos, metric: "바이트까지 같은 git 사본", before: "200", after: "1316", after_label: "1,316개", unit: "개", year: 2026 }
+    - { work: Solarljos, slug: solarljos, metric: "검색 중 가장 긴 멈춤", before: "4.3", after: "0.5", unit: "초", year: 2026, pick: "Solarljos 검색 중 멈춤" }

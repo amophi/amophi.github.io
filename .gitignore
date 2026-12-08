@@ -1,0 +1,11 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/
+.bundle/
+Gemfile.lock
+.taste-skill/
+
+# local picture sources (the WebP files under assets/img are what the site uses)
+tools/sources/

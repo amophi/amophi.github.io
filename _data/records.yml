@@ -1,0 +1,21 @@
+awards:
+  - { name: "2026 장애인 분야 해커톤 입선 (디지털 포용 분야)", by: "한국장애인재단", date: "2026.11" }
+  - { name: "제13회 전국 ICT융합 공모전 장려상", by: "충북과학기술혁신원 · 충북인공지능산업협회", date: "2026.09" }
+  - { name: "2026 달서 전국 대학생 AI활용 아이디어 콘테스트 은상", by: "대구광역시 달서구", date: "2026.08" }
+awards_note: "세 상 모두 팀 SOVIS · SoundVisualizer, 팀장"
+
+certs:
+  - { name: "SQLD (SQL 개발자)", date: "2026.09" }
+  - { name: "ADsP (데이터 분석 준전문가)", date: "2026.08" }
+  - { name: "AWS Certified AI Practitioner", date: "2026.08" }
+  - { name: "TOEFL ITP 610", date: "2026.07" }
+  - { name: "TOEIC 930", date: "" }
+
+stack:
+  - { area: "언어", items: "Kotlin · C# · C++ · Python · Java · JavaScript · TypeScript · SQL" }
+  - { area: "모바일 · 데스크톱", items: "Android (Jetpack Compose · JNI) · .NET WPF · Win32 API · PySide6 · VS Code 확장" }
+  - { area: "웹 · 백엔드", items: "React · Next.js · Node.js · Spring Boot · JPA · JSP · Supabase" }
+  - { area: "데이터베이스", items: "PostgreSQL · MySQL · MariaDB · SQL Server · SQLite · Prisma" }
+  - { area: "AI · 데이터", items: "ONNX Runtime · TensorFlow · YAMNet · 오디오 DSP · Ollama" }
+  - { area: "게임", items: "Unity · Photon" }
+  - { area: "시험 · 도구", items: "JMeter · JFR · pytest · Git · GitHub Actions · Figma" }
