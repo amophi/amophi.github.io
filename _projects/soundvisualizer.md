@@ -11,10 +11,10 @@ summary: 청각장애인과 난청 사용자를 위해, 재생되는 소리가 �
 role: 팀장 · 기획 · 앱 개발 · AI 연동 · CI/CD
 team: SOVIS (Android 5명 · Windows 4명)
 period: 2026.03 ~
-status: 배포 중 (Android v1.8.4 · Windows v2.1.1)
+status: 배포 중 (Android v1.10.0 · Windows v2.3.4)
 metrics:
   - { value: "3개", label: "2026년 공모전 수상 (해커톤 입선 · 장려상 · 은상)" }
-  - { value: "18회", label: "Android 릴리스 (v1.0.0 ~ v1.8.4)" }
+  - { value: "21회", label: "Android 릴리스 (v1.0.0 ~ v1.10.0)" }
   - { value: "1,311개", label: "Windows 자동 시험 (v2.1)" }
 highlights:
   - "Windows: Win32 확장 스타일로 클릭이 통과되는 투명 오버레이, 파도 · 원형 · 패드 · 외곽선 모드와 인게임 에디터"
