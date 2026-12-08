@@ -3,6 +3,8 @@
 {% for p in all %}{% assign c = p.category | prepend: "|" | append: "|" %}{% if include.cats contains c %}
 <tr>
 <td><a href="{{ p.url | relative_url }}"><b>{{ p.title }}</b></a><br><sub>{{ p.tag }}</sub></td>
-<td>{{ p.description }}. {{ p.status }}<br><sub>{{ p.tech }}</sub></td>
+<td class="desc">{{ p.description }}. {{ p.status }}</td>
+<td>{% assign ts = p.tech | split: ", " %}{% for t in ts %}<code>{{ t }}</code> {% endfor %}</td>
+<td class="nowrap">{% for c in p.contrib %}{% if c.name %}{{ c.name }} {% endif %}<b>{{ c.pct }}</b>{% if p.private %} 🔒{% endif %}<br><sub>커밋 {{ c.commits }}</sub>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</td>
 </tr>
 {% endif %}{% endfor %}

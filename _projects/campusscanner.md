@@ -5,6 +5,9 @@ year: 2026
 category: 웹
 tag: "MEVI · 공동 개발"
 tech: "Next.js, Supabase, Python"
+contrib:
+  - { pct: "68.0%", commits: "259/381" }
+private: true
 description: 해외 대학의 단기 프로그램을 한곳에서 찾고 비교하는 서비스
 summary: 교환학생은 부담스럽고 여행만 가기는 아쉬운 대학생을 위해, 해외 대학의 Summer · Winter School 같은 1~6주 단기 프로그램의 일정 · 비용 · 지원 마감을 학교 공식 출처와 함께 보여 주는 서비스입니다. MEVI에서 공동으로 개발하고 있고, 저장소에서 가장 많은 커밋을 맡았습니다. 2026년 11월에 공개 베타를 열었습니다.
 role: 공동 개발
@@ -12,7 +15,7 @@ team: MEVI
 period: 2026.10 ~
 status: 공개 베타 운영 중
 metrics:
-  - { value: "254건", label: "작성한 커밋" }
+  - { value: "259건", label: "작성한 커밋" }
   - { value: "1~6주", label: "다루는 프로그램 길이" }
   - { value: "2~3개", label: "한 번에 비교하는 프로그램 수" }
 highlights:

@@ -1,8 +1,12 @@
+experience:
+  - { role: "공동 창업자", detail: "SwapStay, CampusScanner 개발", org: "MEVI", url: "https://github.com/MEVI-TEAM", period: "2026.12 ~" }
+  - { role: "현장실습 인턴", detail: "사내 시스템 기능 개발, 성능 시험·최적화, AI 연동", org: "슈어소프트테크", unit: "AX품질팀", period: "2026.09 ~ 2026.12" }
+
 awards:
-  - { name: "2026 장애인 분야 해커톤 입선 (디지털 포용 분야)", by: "한국장애인재단", date: "2026.11" }
-  - { name: "제13회 전국 ICT융합 공모전 장려상", by: "충북과학기술혁신원 · 충북인공지능산업협회", date: "2026.09" }
-  - { name: "2026 달서 전국 대학생 AI활용 아이디어 콘테스트 은상", by: "대구광역시 달서구", date: "2026.08" }
-awards_note: "세 상 모두 팀 SOVIS · SoundVisualizer, 팀장"
+  - { medal: "🥈", prize: "은상", contest: "2026 달서 전국 대학생 AI활용 아이디어 콘테스트", by: "대구광역시 달서구", date: "2026.08", project: "soundvisualizer", project_name: "SoundVisualizer" }
+  - { medal: "🏅", prize: "장려상", contest: "제13회 전국 ICT융합 공모전", by: "충북과학기술혁신원 · 충북인공지능산업협회", date: "2026.09", project: "soundvisualizer", project_name: "SoundVisualizer" }
+  - { medal: "🎖️", prize: "입선", contest: "2026 장애인 분야 해커톤 (디지털 포용 분야)", by: "한국장애인재단", date: "2026.11", project: "soundvisualizer", project_name: "SoundVisualizer" }
+awards_note: "세 상 모두 팀 SOVIS, 팀장으로 참가"
 
 certs:
   - { name: "SQLD (SQL 개발자)", date: "2026.09" }

@@ -20,77 +20,86 @@ layout: default
 <h2 id="about">👋 About Me</h2>
 <ul>
   <li>🎓 <b>동국대학교 컴퓨터AI학부</b> 22학번 · 학점 4.2 / 4.5</li>
-  <li>💼 <b>슈어소프트테크</b> 인턴 (2026.09 ~) — 사내 시스템 기능 개발, 성능 시험·최적화, AI 연동</li>
-  <li>👥 <b><a href="https://github.com/SOVIS-Team">SOVIS</a></b> 팀장 · <b><a href="https://github.com/MEVI-TEAM">MEVI</a></b> 공동 창업 (2026.12 사업자 등록)</li>
+  <li>👥 <b><a href="https://github.com/SOVIS-Team">SOVIS</a></b> 팀장 · <b><a href="https://github.com/MEVI-TEAM">MEVI</a></b> 공동 창업</li>
   <li>🛠 모바일·데스크톱 앱, 웹 서비스, 게임, 개발 도구를 혼자 또는 팀으로 만듭니다</li>
   <li>🌱 지금 만드는 것: <b>SwapStay</b>, <b>CampusScanner</b></li>
   <li>📂 아래 프로젝트 이름을 누르면 역할, 기간, 잰 값, 구현 내용이 나옵니다</li>
 </ul>
 
+<h2 id="experience">💼 Experience</h2>
+<table>
+<thead><tr><th width="60%">역할</th><th width="40%">소속</th><th class="nowrap">기간</th></tr></thead>
+<tbody>
+{% for x in site.data.records.experience %}<tr><td class="desc"><b>{{ x.role }}</b> — {{ x.detail }}</td><td><b>{% if x.url %}<a href="{{ x.url }}">{{ x.org }}</a>{% else %}{{ x.org }}{% endif %}</b>{% if x.unit %} — {{ x.unit }}{% endif %}</td><td class="nowrap">{{ x.period }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+
 <h2 id="stack">🛠 Tech Stack</h2>
 {% assign b = a | append: 'badges/' %}
 <table class="stack">
-<thead><tr><th>분야</th><th>기술</th></tr></thead>
+<thead><tr><th class="nowrap">분야</th><th width="100%">기술</th></tr></thead>
 <tbody>
-<tr><td><b>Language</b></td><td><img src="{{ b }}kotlin.svg" alt="Kotlin"> <img src="{{ b }}csharp.svg" alt="C#"> <img src="{{ b }}cpp.svg" alt="C++"> <img src="{{ b }}python.svg" alt="Python"> <img src="{{ b }}java.svg" alt="Java"> <img src="{{ b }}javascript.svg" alt="JavaScript"> <img src="{{ b }}typescript.svg" alt="TypeScript"></td></tr>
-<tr><td><b>Mobile · Desktop</b></td><td><img src="{{ b }}android.svg" alt="Android"> <img src="{{ b }}jetpack-compose.svg" alt="Jetpack Compose"> <img src="{{ b }}dotnet-wpf.svg" alt=".NET WPF"> <img src="{{ b }}vscode-extension.svg" alt="VS Code Extension"></td></tr>
-<tr><td><b>Web · Backend</b></td><td><img src="{{ b }}react.svg" alt="React"> <img src="{{ b }}nextjs.svg" alt="Next.js"> <img src="{{ b }}nodejs.svg" alt="Node.js"> <img src="{{ b }}spring-boot.svg" alt="Spring Boot"> <img src="{{ b }}supabase.svg" alt="Supabase"></td></tr>
-<tr><td><b>Database</b></td><td><img src="{{ b }}postgresql.svg" alt="PostgreSQL"> <img src="{{ b }}mysql.svg" alt="MySQL"> <img src="{{ b }}mariadb.svg" alt="MariaDB"> <img src="{{ b }}prisma.svg" alt="Prisma"></td></tr>
-<tr><td><b>AI · Data</b></td><td><img src="{{ b }}onnx-runtime.svg" alt="ONNX Runtime"> <img src="{{ b }}tensorflow.svg" alt="TensorFlow"></td></tr>
-<tr><td><b>Game</b></td><td><img src="{{ b }}unity.svg" alt="Unity"> <img src="{{ b }}photon.svg" alt="Photon"></td></tr>
-<tr><td><b>Tools</b></td><td><img src="{{ b }}git.svg" alt="Git"> <img src="{{ b }}github-actions.svg" alt="GitHub Actions"> <img src="{{ b }}figma.svg" alt="Figma"> <img src="{{ b }}notion.svg" alt="Notion"></td></tr>
+<tr><td class="nowrap"><b>Language</b></td><td><img src="{{ b }}kotlin.svg" alt="Kotlin"> <img src="{{ b }}csharp.svg" alt="C#"> <img src="{{ b }}cpp.svg" alt="C++"> <img src="{{ b }}python.svg" alt="Python"> <img src="{{ b }}java.svg" alt="Java"> <img src="{{ b }}javascript.svg" alt="JavaScript"> <img src="{{ b }}typescript.svg" alt="TypeScript"></td></tr>
+<tr><td class="nowrap"><b>Mobile · Desktop</b></td><td><img src="{{ b }}android.svg" alt="Android"> <img src="{{ b }}jetpack-compose.svg" alt="Jetpack Compose"> <img src="{{ b }}dotnet-wpf.svg" alt=".NET WPF"> <img src="{{ b }}vscode-extension.svg" alt="VS Code Extension"></td></tr>
+<tr><td class="nowrap"><b>Web · Backend</b></td><td><img src="{{ b }}react.svg" alt="React"> <img src="{{ b }}nextjs.svg" alt="Next.js"> <img src="{{ b }}nodejs.svg" alt="Node.js"> <img src="{{ b }}spring-boot.svg" alt="Spring Boot"> <img src="{{ b }}supabase.svg" alt="Supabase"></td></tr>
+<tr><td class="nowrap"><b>Database</b></td><td><img src="{{ b }}postgresql.svg" alt="PostgreSQL"> <img src="{{ b }}mysql.svg" alt="MySQL"> <img src="{{ b }}mariadb.svg" alt="MariaDB"> <img src="{{ b }}prisma.svg" alt="Prisma"></td></tr>
+<tr><td class="nowrap"><b>AI · Data</b></td><td><img src="{{ b }}onnx-runtime.svg" alt="ONNX Runtime"> <img src="{{ b }}tensorflow.svg" alt="TensorFlow"></td></tr>
+<tr><td class="nowrap"><b>Game</b></td><td><img src="{{ b }}unity.svg" alt="Unity"> <img src="{{ b }}photon.svg" alt="Photon"></td></tr>
+<tr><td class="nowrap"><b>Tools</b></td><td><img src="{{ b }}git.svg" alt="Git"> <img src="{{ b }}github-actions.svg" alt="GitHub Actions"> <img src="{{ b }}figma.svg" alt="Figma"> <img src="{{ b }}notion.svg" alt="Notion"></td></tr>
 </tbody>
 </table>
 
 <h2 id="projects">🚀 Projects</h2>
+<blockquote><p>내 기여도는 저장소 커밋 가운데 내가 쓴 커밋의 비율입니다(병합 · 봇 커밋 제외, 2026.12 기준). 회사 저장소는 실습 기간 커밋만 셉니다. 🔒 = 비공개 저장소</p></blockquote>
 
 <h3 id="internship">💼 Internship · SureSoft Tech</h3>
 <table>
-<thead><tr><th>프로젝트</th><th>설명</th></tr></thead>
+<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th class="nowrap">내 기여도</th></tr></thead>
 <tbody>{% include rows.html cats="|현장실습|" %}</tbody>
 </table>
 
 <h3 id="app">📱 App · Desktop · Tool</h3>
 <table>
-<thead><tr><th>프로젝트</th><th>설명</th></tr></thead>
+<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th class="nowrap">내 기여도</th></tr></thead>
 <tbody>{% include rows.html cats="|앱|도구|" %}</tbody>
 </table>
 
 <h3 id="web">🌐 Web</h3>
 <table>
-<thead><tr><th>프로젝트</th><th>설명</th></tr></thead>
+<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th class="nowrap">내 기여도</th></tr></thead>
 <tbody>{% include rows.html cats="|웹|" %}</tbody>
 </table>
 
 <h3 id="ai">🤖 AI · Robotics</h3>
 <table>
-<thead><tr><th>프로젝트</th><th>설명</th></tr></thead>
+<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th class="nowrap">내 기여도</th></tr></thead>
 <tbody>{% include rows.html cats="|대회|" %}</tbody>
 </table>
 
 <h3 id="game">🎮 Game</h3>
 <table>
-<thead><tr><th>프로젝트</th><th>설명</th></tr></thead>
+<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th class="nowrap">내 기여도</th></tr></thead>
 <tbody>{% include rows.html cats="|게임|" %}</tbody>
 </table>
 
 <h2 id="figures">📊 Before → After</h2>
 <table>
-<thead><tr><th>프로젝트</th><th>항목</th><th>전 → 후</th></tr></thead>
+<thead><tr><th class="nowrap">프로젝트</th><th width="100%">항목</th><th class="nowrap">전 → 후</th></tr></thead>
 <tbody>
 {% for g in site.data.figures %}{% for r in g.rows %}
 {% capture bl %}{% if r.before_label %}{{ r.before_label }}{% else %}{{ r.before }}{{ r.unit }}{% endif %}{% endcapture %}
 {% capture al %}{% if r.after_label %}{{ r.after_label }}{% else %}{{ r.after }}{{ r.unit }}{% endif %}{% endcapture %}
-<tr><td><a href="{{ '/work/' | append: r.slug | append: '/' | relative_url }}">{{ r.work }}</a></td><td>{{ r.metric }}</td><td>{{ bl }} → <b>{{ al }}</b></td></tr>
+<tr><td class="nowrap"><a href="{{ '/work/' | append: r.slug | append: '/' | relative_url }}">{{ r.work }}</a></td><td>{{ r.metric }}</td><td class="nowrap">{{ bl }} → <b>{{ al }}</b></td></tr>
 {% endfor %}{% endfor %}
 </tbody>
 </table>
 
 <h2 id="awards">🏆 Awards</h2>
 <table>
-<thead><tr><th>날짜</th><th>수상</th><th>주최</th></tr></thead>
+<thead><tr><th width="100%">수상</th><th class="nowrap">프로젝트</th></tr></thead>
 <tbody>
-{% for x in site.data.records.awards %}<tr><td>{{ x.date }}</td><td><b>{{ x.name }}</b></td><td>{{ x.by }}</td></tr>
+{% for x in site.data.records.awards %}<tr><td>{{ x.medal }} <b>{{ x.prize }}</b> — {{ x.contest }}<br><sub>{{ x.date }} · {{ x.by }}</sub></td><td class="nowrap"><a href="{{ '/work/' | append: x.project | append: '/' | relative_url }}">{{ x.project_name }}</a></td></tr>
 {% endfor %}
 </tbody>
 </table>
@@ -98,9 +107,9 @@ layout: default
 
 <h2 id="certs">📜 Certifications</h2>
 <table>
-<thead><tr><th>자격</th><th>취득</th></tr></thead>
+<thead><tr><th width="100%">자격</th><th class="nowrap">취득</th></tr></thead>
 <tbody>
-{% for x in site.data.records.certs %}<tr><td>{{ x.name }}</td><td>{{ x.date }}</td></tr>
+{% for x in site.data.records.certs %}<tr><td>{{ x.name }}</td><td class="nowrap">{{ x.date }}</td></tr>
 {% endfor %}
 </tbody>
 </table>

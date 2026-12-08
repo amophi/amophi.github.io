@@ -5,6 +5,9 @@ year: 2026
 category: 앱
 tag: "SOVIS · 팀장"
 tech: "Kotlin, C++, C#, ONNX Runtime"
+contrib:
+  - { name: "Android", pct: "81.7%", commits: "228/279" }
+  - { name: "Windows", pct: "69.9%", commits: "216/309" }
 description: 소리의 방향 · 크기 · 종류를 화면 가장자리에 그려 주는 접근성 앱 (Android · Windows)
 summary: 청각장애인과 난청 사용자를 위해, 재생되는 소리가 어느 쪽에서 얼마나 크게 어떤 종류로 나는지를 화면 위 오버레이로 보여 줍니다. Windows판은 영상 · 음악 · 게임 · 화상회의 어떤 화면 위에서도 클릭을 막지 않고 동작하고, Android판은 다른 앱 위에 소리의 방향과 크기를 겹쳐 그리면서 온디바이스 AI가 분류한 소리 종류를 색과 진동으로 알립니다. 팀 SOVIS의 팀장으로 기획부터 개발 · 배포까지 이끌었고, 농학교 청각장애 학생들의 실증을 거쳐 2026년에 공모전 세 곳에서 상을 받았습니다.
 role: 팀장 · 기획 · 앱 개발 · AI 연동 · CI/CD

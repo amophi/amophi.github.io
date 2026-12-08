@@ -5,6 +5,9 @@ year: 2026
 category: 현장실습
 tag: "자동 측정 · 연동 개발"
 tech: "Python, PySide6, SQLite, pytest"
+contrib:
+  - { pct: "6.6%", commits: "45/679" }
+private: true
 description: ISO/IEC 25024 · 5259-2 기반 데이터 품질 측정 데스크톱 앱에 자동 측정, STELLA 연동, 품질 지표를 더한 작업
 summary: 데이터 품질을 국제 표준 지표로 재는 데스크톱 앱 DataQualityAgent에 주기 자동 측정과 STELLA 연동을 만들고, 품질 지표 8종을 구현했습니다. 표준이 정하지 않은 셈법은 숫자로 차이를 보여 주고 결정 표로 협의했고, 기존 측정 시나리오와 다른 DB에서 결과가 한 줄도 다르지 않은지 대조해 확인했습니다.
 role: 자동 측정 설계·개발, STELLA 연동, 품질 지표 개발

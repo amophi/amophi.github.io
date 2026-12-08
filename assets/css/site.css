@@ -93,6 +93,8 @@ td > :last-child { margin-bottom: 0; }
 tr { background: var(--bg); border-top: 1px solid var(--border-muted); }
 tr:nth-child(2n) { background: var(--bg-muted); }
 td img { vertical-align: middle; }
+td code, .nowrap { white-space: nowrap; }
+td.desc { min-width: 16em; }
 
 img { max-width: 100%; box-sizing: content-box; border-style: none; }
 

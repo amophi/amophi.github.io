@@ -9,10 +9,10 @@
 
 | 위치 | 내용 |
 |---|---|
-| `index.html` | 홈: 머리글, 연결 배지, About Me, Tech Stack, Projects 표, Before → After, Awards, Certifications |
+| `index.html` | 홈: 머리글, 연결 배지, About Me, Experience, Tech Stack, Projects 표, Before → After, Awards, Certifications |
 | `_projects/*.md` | 프로젝트 한 개가 파일 한 개입니다. 머리말만 채우면 `/work/<파일 이름>/` 페이지가 생기고 홈 표에도 나옵니다 |
 | `_data/figures.yml` | 측정 전후 값. 홈의 Before → After 표와 각 프로젝트 페이지의 '측정 전후' 표가 함께 씁니다 |
-| `_data/records.yml` | 수상, 자격 · 어학 |
+| `_data/records.yml` | 경력(`experience`), 수상(`awards`: 메달 그림 문자, 상, 대회, 주최, 날짜, 프로젝트), 자격 · 어학 |
 | `_layouts/project.html` | 프로젝트 페이지 틀 |
 | `_includes/rows.html` | 홈 Projects 표의 줄 |
 | `assets/css/site.css` | GitHub README 와 같은 글꼴 · 색 · 표 모양. 밝은 · 어두운 테마를 따릅니다 |
@@ -46,7 +46,8 @@ Windows의 Git Bash에서는 경로가 바뀌지 않게 앞에 `MSYS_NO_PATHCONV
 |---|---|
 | `title` | 이름. 홈 표와 페이지 제목에 씁니다 |
 | `order`, `year`, `category` | 순서(홈 표와 페이지 아래 이전 · 다음), 연도, 종류 |
-| `tag`, `tech` | 홈 표에서 이름 아래 작은 글씨(예: `MEVI · 공동 개발`)와 설명 아래 작은 기술 목록 |
+| `tag`, `tech` | 홈 표에서 이름 아래 작은 글씨(예: `MEVI · 공동 개발`)와 스택 칸(`, `로 나눈 목록) |
+| `contrib`, `private` | 내 기여도: `{ pct: "68.0%", commits: "259/381" }`(저장소가 둘이면 `name`을 붙여 두 줄), 비공개 저장소면 `private: true`(🔒) |
 | `description`, `summary` | 한 줄 소개(검색과 링크 미리보기에도 쓰입니다), Overview 문단 |
 | `role`, `team`, `period`, `status` | 역할, 인원, 기간, 상태. 홈 표에서는 `description` 뒤에 `status`가 붙습니다 |
 | `metrics` | Numbers 표: `{ value: "433개", label: "자동 시험 추가" }` |
