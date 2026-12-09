@@ -47,7 +47,7 @@ Windows의 Git Bash에서는 경로가 바뀌지 않게 앞에 `MSYS_NO_PATHCONV
 | `title` | 이름. 홈 표와 페이지 제목에 씁니다 |
 | `order`, `year`, `category` | 순서(홈 표와 페이지 아래 이전 · 다음), 연도, 종류 |
 | `tag`, `tech` | 홈 표에서 이름 아래 작은 글씨(예: `MEVI · 공동 개발`)와 스택 칸(`, `로 나눈 목록) |
-| `contrib`, `private` | 내 기여도: `{ pct: "68.0%", commits: "259/381" }`(저장소가 둘이면 `name`을 붙여 두 줄), 비공개 저장소면 `private: true`(🔒) |
+| `contrib`, `private` | 내 기여도: `{ pct: "68.6%", commits: "271/395" }`(저장소가 둘이면 `name`을 붙여 두 줄), 비공개 저장소면 `private: true`(🔒) |
 | `description`, `summary` | 한 줄 소개(검색과 링크 미리보기에도 쓰입니다), Overview 문단 |
 | `role`, `team`, `period`, `status` | 역할, 인원, 기간, 상태. 홈 표에서는 `description` 뒤에 `status`가 붙습니다 |
 | `metrics` | Numbers 표: `{ value: "433개", label: "자동 시험 추가" }` |

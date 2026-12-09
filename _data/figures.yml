@@ -2,11 +2,11 @@
 # before_label/after_label override the printed text when the number needs separators.
 - group: 슈어소프트테크 현장실습
   rows:
-    - { work: HERB, slug: herb, metric: "동시 접속 50명 평균 응답", before: "3.9", after: "0.2", unit: "초", year: 2026 }
+    - { work: HERB, slug: herb, metric: "동시 접속 50명 평균 응답 (첫 결과서 대비)", before: "3.9", after: "0.21", unit: "초", year: 2026 }
     - { work: HERB, slug: herb, metric: "같은 조건의 오류율", before: "18.2", after: "0", unit: "%", year: 2026 }
     - { work: HERB, slug: herb, metric: "관리자 대시보드 응답", before: "13.9", after: "0.18", unit: "초", year: 2026 }
     - { work: HERB, slug: herb, metric: "주요 19개 화면의 SQL 수", before: "817", after: "268", unit: "건", year: 2026 }
-    - { work: HERB, slug: herb, metric: "문서 990개 번호 일괄 부여", before: "39.5", after: "0.4", unit: "초", year: 2026 }
+    - { work: HERB, slug: herb, metric: "문서 990개 번호 일괄 부여", before: "39.5", after: "0.4", after_label: "0.4~0.6초", unit: "초", year: 2026 }
     - { work: STELLA, slug: stella, metric: "품질점수 첫 조회 (약 1,300만 행)", before: "27.6", after: "4.4", unit: "초", year: 2026 }
     - { work: STELLA, slug: stella, metric: "통계 첫 결과 (300만 행)", before: "4.7", after: "0.8", unit: "초", year: 2026 }
     - { work: STELLA, slug: stella, metric: "어두운 화면 글자 대비", before: "1.78", after: "5.3", unit: ":1", year: 2026 }

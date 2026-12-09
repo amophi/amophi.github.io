@@ -6,7 +6,7 @@ category: 도구
 tag: "1인 개발"
 tech: "JavaScript, scrcpy, WebCodecs"
 contrib:
-  - { pct: "97.1%", commits: "34/35" }
+  - { pct: "97.2%", commits: "35/36" }
 description: USB로 연결한 안드로이드 화면을 VS Code 사이드바에서 보고 조작하는 확장
 summary: 연결한 안드로이드 기기의 화면을 VS Code 사이드바 패널에 띄우고 마우스와 키보드로 조작합니다. scrcpy 실행 파일 대신 기기의 scrcpy 서버와 직접 통신하는 클라이언트를 npm 의존성 없이 순수 JavaScript로 만들어, 앱 하나를 가상 디스플레이에 따로 띄우고 폰 본체 화면은 비워 둘 수 있습니다. VS Code Marketplace와 Open VSX에 v0.3.1을 배포했습니다.
 role: 1인 개발 (기획 · 설계 · 구현 · 실기기 검증 · 배포 자동화)
@@ -14,8 +14,8 @@ team: 1명
 period: 2026.09 ~
 status: 배포 중 (v0.3.1)
 metrics:
-  - { value: "1,199회", label: "Open VSX 다운로드 (2026.12.03 기준)" }
-  - { value: "0.1초", label: "디코더 오류 뒤 화면이 돌아오는 시간 (약)" }
+  - { value: "1,309회", label: "Open VSX 다운로드 (2026.12.09 기준, VS Code Marketplace 설치 86회)" }
+  - { value: "0.1초", label: "디코더 오류 뒤 화면이 돌아오는 시간 (약, 기존 기록 기준)" }
   - { value: "0개", label: "npm 의존성" }
 highlights:
   - adb reverse 터널로 scrcpy 서버의 영상 · 제어 소켓을 받고, H.264를 웹뷰의 WebCodecs로 디코딩
